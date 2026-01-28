@@ -1,0 +1,14 @@
+var g_data = {
+a1502:{
+scopes:[{s:'1242',b:'1',val:'dma_pkg'},{val:'top_adapter'},{link:'z.htm?f=0&s=1502',val:'bus2reg'}]
+,assertions:[{dummy:0},{cr:'c',c:'g',z:'immed__22',fc:'Gr',pc:'Gr',h0:'0',h1:'3921'}
+],
+},
+a2250:{
+scopes:[{s:'1990',b:'1',val:'work.dma_pkg'},{val:'top_adapter'},{link:'z.htm?f=0&s=2250',val:'bus2reg'}]
+,assertions:[{dummy:0},{cr:'c',c:'g',z:'immed__22',fc:'Gr',pc:'Gr',h0:'0',h1:'3921'}
+],
+},
+dummyEnd:0
+};
+processAssertionsData(g_data,1);
